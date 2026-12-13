@@ -1,0 +1,177 @@
+```html
+{% extends "base.html" %}
+{% block title %}About Us{% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<section class="about-hero text-white text-center d-flex align-items-center justify-content-center">
+    <div class="container">
+        <h1 class="display-3 fw-bold">About Our Hotels</h1>
+        <p class="fs-5">Your comfort, our priority. Experience stays worth remembering.</p>
+        <a href="/" class="btn btn-warning btn-lg mt-3">Explore Hotels</a>
+    </div>
+</section>
+
+<!-- About Introduction -->
+<section class="container py-5">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000"
+                 class="img-fluid rounded-4 shadow" alt="Luxury hotel">
+        </div>
+        <div class="col-lg-6">
+            <h6 class="text-warning fw-bold">WHO WE ARE</h6>
+            <h2 class="fw-bold mb-3">Making Every Stay Special</h2>
+            <p class="text-secondary">
+                Welcome to our hotel booking platform. We help travellers
+                discover and book comfortable hotels at affordable prices.
+                Whether you are travelling for business, vacation, or a family
+                trip, we make finding the perfect stay simple and convenient.
+            </p>
+            <p class="text-secondary">
+                Our goal is to provide a smooth booking experience, trusted
+                hotel options, and excellent customer support so that you
+                can focus on enjoying your journey.
+            </p>
+            <a href="/" class="btn btn-dark mt-2">Book Your Stay</a>
+        </div>
+    </div>
+</section>
+
+<!-- Our Services -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h6 class="text-warning fw-bold">WHAT WE OFFER</h6>
+        <h2 class="fw-bold mb-4">Our Services</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 p-4">
+                    <div class="display-4 text-warning mb-3">🏨</div>
+                    <h5 class="fw-bold">Quality Hotels</h5>
+                    <p class="text-secondary">Discover comfortable hotels and stays for every type of traveller.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 p-4">
+                    <div class="display-4 text-warning mb-3">📅</div>
+                    <h5 class="fw-bold">Easy Booking</h5>
+                    <p class="text-secondary">Book your preferred hotel through a simple and convenient process.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm h-100 p-4">
+                    <div class="display-4 text-warning mb-3">🎧</div>
+                    <h5 class="fw-bold">Customer Support</h5>
+                    <p class="text-secondary">Get assistance whenever you need help with your booking.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h6 class="text-warning fw-bold">OUR ADVANTAGES</h6>
+        <h2 class="fw-bold">Why Choose Us?</h2>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <h5 class="fw-bold">✓ Affordable Prices</h5>
+            <p class="text-secondary">Find hotel options that suit your travel budget.</p>
+        </div>
+
+        <div class="col-md-6">
+            <h5 class="fw-bold">✓ Trusted Hotel Information</h5>
+            <p class="text-secondary">Explore useful hotel details before making a booking.</p>
+        </div>
+
+        <div class="col-md-6">
+            <h5 class="fw-bold">✓ Simple User Experience</h5>
+            <p class="text-secondary">Search, compare, and book hotels with ease.</p>
+        </div>
+
+        <div class="col-md-6">
+            <h5 class="fw-bold">✓ Multiple Choices</h5>
+            <p class="text-secondary">Choose from different hotels and accommodation options.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Facilities -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h6 class="text-warning fw-bold">COMFORT & CONVENIENCE</h6>
+        <h2 class="fw-bold mb-4">Popular Hotel Facilities</h2>
+
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <div class="bg-white rounded-3 shadow-sm p-4">
+                    <div class="fs-2">📶</div>
+                    <h6 class="mt-2">Free Wi-Fi</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white rounded-3 shadow-sm p-4">
+                    <div class="fs-2">🏊</div>
+                    <h6 class="mt-2">Swimming Pool</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white rounded-3 shadow-sm p-4">
+                    <div class="fs-2">🍽️</div>
+                    <h6 class="mt-2">Restaurant</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white rounded-3 shadow-sm p-4">
+                    <div class="fs-2">🚗</div>
+                    <h6 class="mt-2">Parking</h6>
+                </div>
+            </div>
+        </div>
+        <p class="text-secondary mt-3 small">Facilities vary by hotel. Check individual hotel details before booking.</p>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="booking-banner text-white text-center py-5">
+    <div class="container">
+        <h2 class="fw-bold">Ready for Your Next Journey?</h2>
+        <p class="fs-5">Find your perfect stay and make your trip memorable.</p>
+        <a href="/" class="btn btn-warning btn-lg mt-2">Book a Hotel Now</a>
+    </div>
+</section>
+
+<style>
+.about-hero {
+    min-height: 400px;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600") center/cover;
+}
+
+.booking-banner {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600") center/cover;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12) !important;
+}
+</style>
+
+{% endblock body %}
+```

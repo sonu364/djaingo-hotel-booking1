@@ -1,0 +1,227 @@
+{% extends "base.html" %}
+{% block title %}Contact Us{% endblock title %}
+
+{% block body %}
+
+{% if messages %}
+    {% for message in messages %}
+        <div class="alert alert-success alert-dismissible fade show mb-0 rounded-0 text-center" role="alert">
+            <strong>Success!</strong> {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    {% endfor %}
+{% else %}
+    <div class="alert alert-warning alert-dismissible fade show mb-0 rounded-0 text-center" role="alert">
+        <strong>Note:</strong> Check the fields again before submitting.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+{% endif %}
+
+<!-- Hero Section -->
+<section class="bg-dark text-white text-center py-5">
+    <div class="container py-5">
+        <h1 class="display-3 fw-bold">Contact Us</h1>
+        <p class="fs-5 text-light mb-0">We are here to help you plan your perfect stay.</p>
+    </div>
+</section>
+
+<!-- Contact Information -->
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h6 class="text-warning fw-bold">GET IN TOUCH</h6>
+        <h2 class="fw-bold">We Would Love to Hear From You</h2>
+        <p class="text-secondary">Have a question about a hotel or booking? Contact our team.</p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="card-body">
+                    <div class="fs-1">📍</div>
+                    <h5 class="fw-bold mt-3">Our Address</h5>
+                    <p class="text-secondary mb-0">Empire State Building, Kharadi, near Amanora Town Eon IT Park</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="card-body">
+                    <div class="fs-1">📞</div>
+                    <h5 class="fw-bold mt-3">Phone Number</h5>
+                    <p class="text-secondary mb-0">+91 7219241915</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="card-body">
+                    <div class="fs-1">✉️</div>
+                    <h5 class="fw-bold mt-3">Email Address</h5>
+                    <p class="text-secondary mb-0">supportrohit@yourhotel.com</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Form -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+
+            <div class="col-lg-5">
+                <h6 class="text-warning fw-bold">SEND US A MESSAGE</h6>
+                <h2 class="fw-bold mb-3">Let's Talk About Your Next Stay</h2>
+                <p class="text-secondary">
+                    Whether you need help with a reservation, want more
+                    information about our hotels, or have feedback,
+                    feel free to send us a message.
+                </p>
+
+                <div class="mt-4">
+                    <h6 class="fw-bold">✓ Booking Assistance</h6>
+                    <p class="text-secondary">Get help with your hotel reservations.</p>
+
+                    <h6 class="fw-bold">✓ General Enquiries</h6>
+                    <p class="text-secondary">Ask us anything about our services.</p>
+
+                    <h6 class="fw-bold">✓ Feedback & Suggestions</h6>
+                    <p class="text-secondary">Share your experience and suggestions.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
+                    <h3 class="fw-bold mb-4">Send a Message</h3>
+
+                    <form method="POST" action="">
+                        {% csrf_token %}
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Full Name</label>
+                                <input type="text" name="name" class="form-control form-control-lg rounded-3"
+                                       placeholder="Enter your name" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Email Address</label>
+                                <input type="email" name="email" class="form-control form-control-lg rounded-3"
+                                       placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Phone Number</label>
+                                <input type="tel" name="phone" class="form-control form-control-lg rounded-3"
+                                       placeholder="Enter your phone number">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Subject</label>
+                                <select name="subject" class="form-select form-select-lg rounded-3" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="Booking Enquiry">Booking Enquiry</option>
+                                    <option value="Reservation Support">Reservation Support</option>
+                                    <option value="Payment Issue">Payment Issue</option>
+                                    <option value="General Enquiry">General Enquiry</option>
+                                    <option value="Feedback">Feedback</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Your Message</label>
+                                <textarea name="message" class="form-control rounded-3" rows="5"
+                                          placeholder="Write your message here..."
+                                          required></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-warning btn-lg w-100 fw-semibold">
+                                    Send Message
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="container py-5">
+    <div class="text-center mb-4">
+        <h6 class="text-warning fw-bold">HELP & SUPPORT</h6>
+        <h2 class="fw-bold">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="accordion" id="faqAccordion">
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq1">
+                    How can I book a hotel?
+                </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show"
+                 data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-secondary">
+                    Visit our home page, explore available hotels, select your preferred hotel,
+                    and follow the booking process.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq2">
+                    How can I get help with my reservation?
+                </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-secondary">
+                    Contact our support team using the phone number or email address listed above.
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Can I cancel my hotel booking?
+                </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-secondary">
+                    Cancellation depends on the hotel's booking and cancellation policy.
+                    Check your reservation details.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="bg-dark text-white text-center py-5">
+    <div class="container py-3">
+        <h2 class="fw-bold">Need Help With Your Booking?</h2>
+        <p class="fs-5 text-light">Our team is ready to assist you.</p>
+        <a href="/" class="btn btn-warning btn-lg mt-2 fw-semibold">Explore Hotels</a>
+    </div>
+</section>
+
+{% endblock body %}

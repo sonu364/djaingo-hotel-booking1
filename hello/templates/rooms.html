@@ -1,0 +1,278 @@
+```html
+{% extends "base.html" %}
+{% block title %}Our Rooms{% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<section class="bg-dark text-white text-center py-5">
+    <div class="container py-5">
+        <h1 class="display-3 fw-bold">Discover Our Rooms</h1>
+        <p class="lead">Comfort, luxury and relaxation for every journey.</p>
+        <a href="#room-list" class="btn btn-warning btn-lg mt-3">
+            Explore Rooms
+        </a>
+    </div>
+</section>
+
+
+<!-- Introduction -->
+<section class="container text-center py-5">
+    <h6 class="text-warning fw-bold">OUR ACCOMMODATION</h6>
+    <h2 class="fw-bold">Find Your Perfect Stay</h2>
+    <p class="text-secondary mt-3">
+        Explore our comfortable accommodation options.
+        Whether travelling alone, with family or friends,
+        find a room that suits your needs.
+    </p>
+</section>
+
+
+<!-- Room Cards -->
+<section class="container pb-5" id="room-list">
+
+    <div class="text-center mb-5">
+        <h6 class="text-warning fw-bold">COMFORT & LUXURY</h6>
+        <h2 class="fw-bold">Our Available Rooms</h2>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <!-- Room 1 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+                     class="card-img-top" alt="Standard Room">
+
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark">Popular</span>
+                    <h5 class="card-title fw-bold mt-2">Standard Room</h5>
+                    <p class="card-text text-secondary">
+                        A comfortable and affordable room for a relaxing stay.
+                    </p>
+
+                    <p>🛏️ 1 Bed | 👤 2 Guests | 📶 Free Wi-Fi</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹1,999</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Room 2 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800"
+                     class="card-img-top" alt="Deluxe Room">
+
+                <div class="card-body">
+                    <span class="badge bg-success">Comfort</span>
+                    <h5 class="card-title fw-bold mt-2">Deluxe Room</h5>
+                    <p class="card-text text-secondary">
+                        Enjoy extra space and modern interiors for your stay.
+                    </p>
+
+                    <p>🛏️ King Bed | 👤 2 Guests | ❄️ AC</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹2,999</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Room 3 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800"
+                     class="card-img-top" alt="Luxury Room">
+
+                <div class="card-body">
+                    <span class="badge bg-primary">Luxury</span>
+                    <h5 class="card-title fw-bold mt-2">Luxury Room</h5>
+                    <p class="card-text text-secondary">
+                        Experience elegant interiors and premium comfort.
+                    </p>
+
+                    <p>🛏️ King Bed | 👤 2 Guests | 📺 Smart TV</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹3,999</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Room 4 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800"
+                     class="card-img-top" alt="Family Room">
+
+                <div class="card-body">
+                    <span class="badge bg-info text-dark">Family</span>
+                    <h5 class="card-title fw-bold mt-2">Family Room</h5>
+                    <p class="card-text text-secondary">
+                        Spacious accommodation designed for families.
+                    </p>
+
+                    <p>🛏️ 2 Beds | 👤 4 Guests | 📶 Free Wi-Fi</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹4,499</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Room 5 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800"
+                     class="card-img-top" alt="Executive Room">
+
+                <div class="card-body">
+                    <span class="badge bg-secondary">Business</span>
+                    <h5 class="card-title fw-bold mt-2">Executive Room</h5>
+                    <p class="card-text text-secondary">
+                        A stylish and convenient space for business travellers.
+                    </p>
+
+                    <p>🛏️ King Bed | 👤 2 Guests | 💻 Work Desk</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹3,499</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Room 6 -->
+        <div class="col">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800"
+                     class="card-img-top" alt="Premium Suite">
+
+                <div class="card-body">
+                    <span class="badge bg-danger">Premium</span>
+                    <h5 class="card-title fw-bold mt-2">Premium Suite</h5>
+                    <p class="card-text text-secondary">
+                        A premium experience with generous space and luxury.
+                    </p>
+
+                    <p>🛏️ King Bed | 👤 3 Guests | 🛋️ Living Area</p>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h4 class="text-warning fw-bold mb-0">₹5,999</h4>
+                            <small class="text-secondary">Per night</small>
+                        </div>
+                        <a href="{% url 'contact' %}" class="btn btn-dark">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Room Facilities -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+
+        <h6 class="text-warning fw-bold">EXTRA COMFORT</h6>
+        <h2 class="fw-bold mb-5">Room Facilities</h2>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white shadow-sm rounded p-4 h-100">
+                    <h1>📶</h1>
+                    <h6 class="fw-bold">Free Wi-Fi</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white shadow-sm rounded p-4 h-100">
+                    <h1>❄️</h1>
+                    <h6 class="fw-bold">Air Conditioning</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white shadow-sm rounded p-4 h-100">
+                    <h1>📺</h1>
+                    <h6 class="fw-bold">Television</h6>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="bg-white shadow-sm rounded p-4 h-100">
+                    <h1>🚿</h1>
+                    <h6 class="fw-bold">Private Bathroom</h6>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-secondary small mt-4">
+            Facilities vary depending on the selected room category.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- Booking CTA -->
+<section class="bg-dark text-white text-center py-5">
+    <div class="container">
+        <h2 class="fw-bold">Ready to Experience Comfort?</h2>
+        <p class="lead">Choose your room and plan your next stay with us.</p>
+
+        <a href="{% url 'contact' %}" class="btn btn-warning btn-lg mt-2">
+            Contact Us
+        </a>
+    </div>
+</section>
+
+{% endblock body %}
+```
